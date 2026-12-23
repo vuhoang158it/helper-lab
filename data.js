@@ -1910,5 +1910,205 @@ const QUESTION_BANK = [
   {
     "q": "Ph. Ăng ghen đã phân chia vận động thành 5 hình thức cơ bản. Sự phân chia đó dựa trên những nguyên tắc nào?",
     "a": "Các hình thức vận động phải tương ứng với trình độ nhất định của tổ chức vật chất."
+  },
+  {
+    "q": "Xét dãy bit dữ liệu 1101, mã Hamming thêm các bit chẵn lẻ C1, C2, C3. Hỏi C3C2C1 có giá trị nào? (LMS ghi 010; chuẩn chẵn lẻ chẵn 001)",
+    "a": "C3C2C1 = 010"
+  },
+  {
+    "q": "Năm 1977 hãng Apple cho ra đời máy vi tính để bàn đầu tiên với bộ vi xử lý bao nhiêu bit?",
+    "a": "8 bit"
+  },
+  {
+    "q": "Bộ vi xử lý 80286 của máy tính IBM PC/AT ra đời trong năm nào?",
+    "a": "1984"
+  },
+  {
+    "q": "Trong hệ thống máy tính, bus địa chỉ được nối với thành phần nào?",
+    "a": "Bộ giải mã địa chỉ"
+  },
+  {
+    "q": "Cho biểu thức logic 2 biến A, B (lỗi hiển thị đề và đáp án trên LMS).",
+    "a": null
+  },
+  {
+    "q": "Thành phần nào được sử dụng để vận chuyển thông tin giữa các thiết bị trong máy tính?",
+    "a": "Bus hệ thống"
+  },
+  {
+    "q": "Theo chuẩn IEEE 754-1985, số dấu chấm động độ chính xác đơn có độ dài bao nhiêu bit?",
+    "a": "32"
+  },
+  {
+    "q": "Số nhị phân 1101 ứng với số thập phân nào?",
+    "a": "13"
+  },
+  {
+    "q": "Khẳng định nào sau đây đúng về phương pháp bit chẵn lẻ-chẵn?",
+    "a": "Phương pháp bit chẵn lẻ-chẵn có thể phát hiện được lỗi 1 bit."
+  },
+  {
+    "q": "Mã ASCII 7 bit của chữ 'A' là 100 0001, chữ 'a' có mã bao nhiêu?",
+    "a": "110 0001"
+  },
+  {
+    "q": "Các thanh ghi đoạn trong vi xử lý Intel 8086 có độ rộng bao nhiêu bit?",
+    "a": "16"
+  },
+  {
+    "q": "Không gian địa chỉ bộ nhớ vật lý của vi xử lý Intel 8086 là bao nhiêu?",
+    "a": "1 MB"
+  },
+  {
+    "q": "Lệnh MOV AX, BX sử dụng chế độ định địa chỉ nào?",
+    "a": "Thanh ghi"
+  },
+  {
+    "q": "Khi chân tín hiệu S4=S3=0 trên Intel 8086 thì thanh ghi đoạn nào được truy xuất?",
+    "a": "ES"
+  },
+  {
+    "q": "Trong chip vi xử lý Intel 8086, thanh ghi nào thuộc khối ghép nối bus (BIU)?",
+    "a": "CS"
+  },
+  {
+    "q": "Vi xử lý Intel 8086 có độ rộng bus địa chỉ là bao nhiêu bit?",
+    "a": "20"
+  },
+  {
+    "q": "Trong vi xử lý Intel 8086, ngắt số 1 ở địa chỉ nào?",
+    "a": "0000h:0004h đến 0000h:0007h"
+  },
+  {
+    "q": "Trạng thái QS1, QS0 trên Intel 8086 để xác định byte thứ nhất của mã lệnh là gì?",
+    "a": "01"
+  },
+  {
+    "q": "Khi chân tín hiệu S4=S3=1 trên Intel 8086 thì thanh ghi nào được truy xuất? (LMS ghi SS nhưng phần giải thích ghi DS)",
+    "a": "DS"
+  },
+  {
+    "q": "Vi xử lý Intel 8086 có bao nhiêu thanh ghi đoạn?",
+    "a": "4"
+  },
+  {
+    "q": "Trừu tượng hóa khoa học là phương pháp?",
+    "a": "Là phương pháp gạt bỏ những bộ phận phức tạp của đối tượng nghiên cứu, quá trình đi từ cụ thể đến trừu tượng và ngược lại."
+  },
+  {
+    "q": "Hãy chọn phương án đúng. Ai là người được coi là sáng lập ra kinh tế chính trị tư sản cổ điển?",
+    "a": "W. Petty"
+  },
+  {
+    "q": "Chọn phương án đúng về quy luật kinh tế và chính sách kinh tế.",
+    "a": "Quy luật kinh tế là cơ sở của chính sách kinh tế. Chính sách kinh tế là hoạt động chủ quan của nhà nước trên cơ sở nhận thức và vận dụng các quy luật khách quan. Quy luật kinh tế và chính sách kinh tế đều phụ thuộc vào các điều kiện khách quan."
+  },
+  {
+    "q": "Khi nghiên cứu phương thức sản xuất tư bản chủ nghĩa, C.Mác bắt đầu từ:",
+    "a": "Sản xuất hàng hoá giản đơn và hàng hoá"
+  },
+  {
+    "q": "Kinh tế chính trị Mác – Lênin có những chức năng nào sau đây?",
+    "a": "Nhận thức; thực tiễn; tư tưởng; phương pháp luận."
+  },
+  {
+    "q": "Phương pháp nghiên cứu chủ yếu của kinh tế chính trị Mác – Lênin là phương pháp nào sau đây?",
+    "a": "Phương pháp trừu tượng hóa khoa học."
+  },
+  {
+    "q": "Hãy chọn phương án đúng. Hoạt động nào được coi là cơ bản nhất và là cơ sở của đời sống xã hội loài người?",
+    "a": "Hoạt động sản xuất của cải vật chất"
+  },
+  {
+    "q": "Hãy chọn phương án đúng về đặc điểm của quy luật kinh tế.",
+    "a": "Mang tính chủ quan và khách quan. (Lưu ý: theo phản hồi trên trang LMS là vậy, nhưng về lý thuyết chuẩn giáo trình thì quy luật kinh tế mang tính khách quan và phát huy tác dụng thông qua hoạt động kinh tế của con người.)"
+  },
+  {
+    "q": "Theo A.Smith, kinh tế chính trị hướng tới hai mục tiêu nào sau đây?",
+    "a": "Tạo ra nguồn thu nhập dồi dào và sinh kế cho người dân; tạo khả năng có được nguồn ngân sách đầy đủ cho nhà nước."
+  },
+  {
+    "q": "Hãy chọn đáp án đúng. Tiền đề lý luận trực tiếp của Kinh tế chính trị Mác – Lênin là học thuyết nào sau đây?",
+    "a": "Kinh tế chính trị cổ điển Anh"
+  },
+  {
+    "q": "Hàng hóa có hai thuộc tính nào sau đây?",
+    "a": "Giá trị sử dụng và giá trị"
+  },
+  {
+    "q": "Chọn phương án đúng cho câu hỏi sau: Dấu hiệu đặc trưng cơ bản của cơ chế thị trường là gì?",
+    "a": "Là cơ chế hình thành giá cả một cách tự do. Người bán, người mua thông qua thị trường để xác định giá cả của hàng hóa, dịch vụ."
+  },
+  {
+    "q": "Mâu thuẫn cơ bản của nền sản xuất hàng hóa?",
+    "a": "Mâu thuẫn giữa lao động tư nhân với lao động xã hội"
+  },
+  {
+    "q": "Dịch vụ có những đặc điểm nào khác với hàng hóa thông thường sau đây?",
+    "a": "Là hàng hóa không thể cất trữ; sản xuất và tiêu dùng diễn ra đồng thời."
+  },
+  {
+    "q": "Bản chất của nền kinh tế thị trường là gì?",
+    "a": "Là nền kinh tế được vận hành theo cơ chế thị trường."
+  },
+  {
+    "q": "Kinh tế thị trường không thể tự khắc phục được tình trạng cạn kiệt tài nguyên không thể tái tạo, suy thoái môi trường tự nhiên, môi trường xã hội vì nguyên nhân nào sau đây?",
+    "a": "Vì mục tiêu của các chủ thể sản xuất kinh doanh trong nền kinh tế thị trường là tối đa hóa lợi nhuận."
+  },
+  {
+    "q": "Thị trường theo nghĩa hẹp là:",
+    "a": "Nơi diễn ra hành vi trao đổi, mua bán hàng hóa giữa các chủ thể kinh tế với nhau."
+  },
+  {
+    "q": "Quy luật cạnh tranh có nội dung cơ bản nào sau đây?",
+    "a": "Điều tiết một cách khách quan mối quan hệ ganh đua kinh tế giữa các chủ thể trong sản xuất và trao đổi hàng hóa."
+  },
+  {
+    "q": "Động lực sáng tạo của các chủ thể kinh tế trong nền kinh tế thị trường là gì vì sao?",
+    "a": "Sự sáng tạo của các chủ thể được đền đáp bằng lợi ích và nền kinh tế thị trường luôn chấp nhận những ý tưởng sáng tạo mới."
+  },
+  {
+    "q": "Các yếu tố cấu thành thị trường là:",
+    "a": "hàng hóa, tiền tệ, người mua, người bán"
+  },
+  {
+    "q": "Ai là người được coi là nhà kinh tế thời kỳ công trường thủ công?",
+    "a": "A.Smith"
+  },
+  {
+    "q": "Thuật ngữ \"kinh tế chính trị\" được sử dụng lần đầu tiên vào năm nào?",
+    "a": "1615"
+  },
+  {
+    "q": "Khẳng định nào sau đây đúng?",
+    "a": "Trong cùng một đơn vị thời gian lao động phức tạp tạo ra một lượng giá trị nhiều hơn lao động giản đơn."
+  },
+  {
+    "q": "Một trong những đặc trưng của kinh tế thị trường là gì?",
+    "a": "Kinh tế thị trường đòi hỏi sự đa dạng của các chủ thể kinh tế, nhiều hình thức sở hữu. Các chủ thể kinh tế bình đẳng trước pháp luật."
+  },
+  {
+    "q": "Chức năng nào của kinh tế chính trị Mác – Lênin cung cấp hệ thống tri thức lý luận về sự vận động của các quan hệ giữa người với người trong sản xuất và trao đổi?",
+    "a": "Chức năng nhận thức"
+  },
+  {
+    "q": "Đối tượng nghiên cứu của kinh tế chính trị Mác – Lênin là gì?",
+    "a": "Các quan hệ xã hội của sản xuất và trao đổi mà các quan hệ này được đặt trong sự liên hệ biện chứng với trình độ phát triển của lực lượng sản xuất và kiến trúc thượng tầng tương ứng của phương thức sản xuất nhất định."
+  },
+  {
+    "q": "D.Ricardo là nhà kinh tế của thời kỳ nào?",
+    "a": "Thời kỳ đại công nghiệp cơ khí"
+  },
+  {
+    "q": "Phương án nào sau đây là sự sắp xếp các hình thái giá trị từ thấp đến cao?",
+    "a": "Hình thái giá trị giản đơn hay ngẫu nhiên; hình thái giá trị đầy đủ hay mở rộng; hình thái chung của giá trị; hình thái tiền."
+  },
+  {
+    "q": "Sản xuất hàng hóa ra đời khi có 2 điều kiện nào sau đây?",
+    "a": "Phân công lao động xã hội và sự tách biệt về mặt kinh tế của các chủ thể sản xuất."
+  },
+  {
+    "q": "Khẳng định nào sau đây đúng?",
+    "a": "Cường độ lao động không làm thay đổi lượng giá trị của một đơn vị hàng hóa."
   }
 ];
